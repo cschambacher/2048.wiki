@@ -7,29 +7,34 @@
 
 The rules are that on each turn the player must choose a direction (up, down, left or right) and all tiles move as far as possible in that direction, some more than others. Two adjacent tiles (in that direction only) with matching numbers combine into one tile bearing the sum of those numbers. A move is valid when at least one tile can be moved, if only by combination. A new tile with the value of 2 is spawned at the end of each turn at a randomly chosen empty square, if there is one. To win the player must create a tile with the number 2048. The player loses if no valid moves are possible.
 
-2048 is primarily built with JavaScript, Html and CSS.
+2048 is primarily built with JavaScript,React Html and CSS.
 
 ## 3. Functionality & MVP
 1. Hosting on Heroku ()
 
-2. Rendering the game (2 days)
+2. Rendering the game (1 day)
+  > * setup
   > * Grid and tiles
 
-3. Game logic (2 days)
-  > * Logged in users can create routes
+3. Game logic (1 day)
+  > * game mouvement in one direction
+  > * game mouvement in four directions
+  > * game logic
 
-4. CSS styling (2 days)
-  > * Logged in users can access a dashboard and receive recommended routes
+4. CSS styling (1 day)
+  > * game end and score 
+  > * different colors for each type of tile
+  > * style and animation with canvas
 
-6. Production README ()
+5. Production README ()
 
 ## 4.Technologies & Challenges
 
 ### 1. Architecture
-goPup is built with JavaScript, Html and CSS. 
+2048 is built with JavaScript, React, Html and CSS. 
 
 ### 2. Technical challenges:
-  > * CSS
+  > * CSS and canvas
   > * Storing the score
   > * Implementing the game rules
 
