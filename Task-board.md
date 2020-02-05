@@ -13,4 +13,4 @@
 | 1 move (4 dir)              	|  ⚠️	|               |  1/2 day     	|          	| 
 | several moves              	|  ⚠️	|               |  1/2 day     	|         	|
 | flag merged tile             	|  ⚠️	|               |  1/2 day     	|          	|
-| score                  	|  ⚠️	|               |  1/2 day     	| ✔️         	|         
+| score                  	|  ⚠️	|               |  1/2 day     	|          	|         
