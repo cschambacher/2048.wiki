@@ -10,7 +10,14 @@
 | board setup              	|  	| Tues 2/4      |  1/2 day     	| ✔️         	|
 | 1 move (one dir)             	|  ⚠️	| Tues 2/4      |  1/2 day     	| ✔️         	|  
 | merge logic              	|  	| Tues 2/4      |  1/2 day     	| ✔️         	|
-| 1 move (4 dir)              	|  ⚠️	|  Wed 2/5      |  2h     	| ✔️          	| 
+| 1 move (4 dir)              	|  	|  Wed 2/5      |  2h     	| ✔️          	| 
 | several moves              	|  ⚠️	|  Wed 2/5      |  1h     	| ✔️         	|
-| flag merged tile             	|  ⚠️	|  Wed 2/4      |  1h     	| ✔️         	|
-| score                  	|  ⚠️	|               |  1/2 day     	|          	|         
+| flag merged tile             	|  	|  Wed 2/4      |  1h     	| ✔️         	|
+| win/lose                  	|  ⚠️	|  Wed 2/4      |  2h      	| ✔️         	|
+| score                  	|  	|  Wed 2/4      |  1h     	| ✔️         	|   
+| best score                  	|  	|               |  1/2 day     	| ✔️         	|
+| basic styling                 |  	|  Wed 2/4      |  2h     	| ✔️         	| 
+| advanced styling              |  	|               |  2h     	|          	| 
+| restart                       |  	|               |  2h     	|          	| 
+| keep going                    |  	|               |  2h     	|          	|
+| animation                     |  	|               |  2h     	|          	|                                              
