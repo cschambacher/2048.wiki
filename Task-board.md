@@ -17,7 +17,7 @@
 | score                  	|  	|  Wed 2/4      |  1h     	| ✔️         	|   
 | best score                  	|  	|  Thur 2/5     |  1h      	| ✔️         	|
 | basic styling                 |  	|  Wed 2/4      |  2h     	| ✔️         	| 
-| advanced styling              |  	|               |  2h     	|          	| 
+| keep game in memory           |  	|  Thur 2/5     |  2h     	| ✔️         	| 
 | restart                       |  	|               |  2h     	|          	| 
 | keep going                    |  	|               |  2h     	|          	|
 | animation                     |  	|               |  2h     	|          	|
